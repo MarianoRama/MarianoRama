@@ -1,46 +1,62 @@
-# Hi, I'm Mariano Rama 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Mariano%20Rama&fontColor=ffffff&fontSize=52&fontAlignY=36" width="100%" alt="Mariano Rama">
+</p>
 
-**Full Stack Developer** from Uruguay 🇺🇾
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;Node.js%2C+React%2C+Python+and+Java;From+the+database+to+the+screen" alt="Full Stack Developer">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marianorama"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://marianorama.com"><img src="https://img.shields.io/badge/Portfolio-374151?style=for-the-badge" alt="Portfolio"></a>
+  <a href="mailto:marianorama36@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+## 👋 About me
 
 I study Information Technology Analyst at Universidad ORT Uruguay (6th semester, intermediate degree: Programmer Analyst). I like building complete applications, from the database to the screen.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+📍 Uruguay &nbsp;·&nbsp; 💬 Spanish (native), English (B1)
 
-## Featured work
+## 🛠️ Tech stack
 
-### Management system for accounting firms (SaaS)
-Final year project built by a team of 3, in production and used by four clients. It covers clients, due dates, cash and banking, collections, email notices and a client portal. Multi-tenant with PostgreSQL row-level security, automated tests and CI/CD. *Private repository.*
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,react,python,java,spring,postgres,docker" alt="JavaScript, Node.js, React, Python, Java, Spring Boot, PostgreSQL, Docker">
+</p>
 
-`Java` `Spring Boot` `React` `PostgreSQL` `Docker` `GitHub Actions` `Playwright`
+## 🚀 Featured work
 
-### AI assistant for accounting firms
-University project, team of 3. It reads invoices and payment slips (PDF or photo) with LLMs, checks the extracted data with guardrails and answers questions about clients through an agent with function calling. *Private repository.*
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>📊 Accounting SaaS</h3>
+<p>Management system for accounting firms, in production with four clients. Final year project, team of 3.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>PostgreSQL</code></p>
+<p>🔒 <i>Private repository</i></p>
+</td>
+<td width="33%" valign="top">
+<h3>🤖 AI Assistant</h3>
+<p>Reads invoices with LLMs and answers questions about clients through an agent. University project, team of 3.</p>
+<p><code>Python</code> <code>Pydantic</code> <code>Streamlit</code> <code>Langfuse</code></p>
+<p>🔒 <i>Private repository</i></p>
+</td>
+<td width="33%" valign="top">
+<h3>🛒 Marketplace</h3>
+<p>REST API with JWT authentication and a React frontend, deployed on Vercel.</p>
+<p><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>React</code></p>
+<p>🔗 <a href="https://github.com/MarianoRama/marketplace-api">API</a> · <a href="https://github.com/MarianoRama/marketplace-client">Client</a></p>
+</td>
+</tr>
+</table>
 
-`Python` `Pydantic` `Streamlit` `Langfuse` `pytest`
+## 🎓 Certifications
 
-### Marketplace
-REST API with JWT authentication and a React frontend, deployed on Vercel.
-[API](https://github.com/MarianoRama/marketplace-api) · [Client](https://github.com/MarianoRama/marketplace-client)
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=for-the-badge&labelColor=232F3E" alt="AWS Certified AI Practitioner (2026)">
+  <a href="https://www.coursera.org/account/accomplishments/specialization/1E1S4WC1D9JR"><img src="https://img.shields.io/badge/Microsoft-IT%20Support%20Specialist-0078D4?style=for-the-badge&labelColor=1f2937" alt="Microsoft IT Support Specialist Professional Certificate (2026)"></a>
+  <img src="https://img.shields.io/badge/Cisco-Networking%20Basics-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1f2937" alt="Cisco Networking Basics course (2026)">
+</p>
 
-`Node.js` `Express` `MongoDB` `React`
-
-## Certifications
-
-- AWS Certified AI Practitioner (2026)
-- [Microsoft IT Support Specialist Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/1E1S4WC1D9JR) (2026)
-- Networking Basics, Cisco Networking Academy (2026)
-
-## Languages
-
-Spanish (native) · English (B1)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/marianorama) · [Portfolio](https://marianorama.github.io) · marianorama36@gmail.com
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=110&section=footer" width="100%" alt="">
+</p>
