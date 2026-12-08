@@ -1,59 +1,46 @@
-<h1 align="center"><b>Hi , I'm Mariano Rama </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+# Hi, I'm Mariano Rama 👋
 
-<img align="right" width=300px alt="Mono" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHl0NWd1azZ4cnpzandxN3dsdWxyaXpjZWMwZG1tbDlucWlnMXd1ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KpACNEh8jXK2Q/giphy.gif" />
+**Full Stack Developer** from Uruguay 🇺🇾
 
-<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+I study Information Technology Analyst at Universidad ORT Uruguay (6th semester, intermediate degree: Programmer Analyst). I like building complete applications, from the database to the screen.
 
-I'm a passionate IT student from Uruguay 🇺🇾
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-I'm currently in my **fifth semester** of a **Technology in Information** degree at Universidad ORT Uruguay, about to complete my final project. I build full stack applications with a strong focus on **backend development**, working with **Node.js, Java/Spring Boot, C#/.NET** and deploying to the cloud.
+## Featured work
 
-I enjoy learning, exploring new tools, and creating productive, innovative and creative solutions through code.
+### Management system for accounting firms (SaaS)
+Final year project built by a team of 3, in production and used by four clients. It covers clients, due dates, cash and banking, collections, email notices and a client portal. Multi-tenant with PostgreSQL row-level security, automated tests and CI/CD. *Private repository.*
 
-- 🌱 Currently learning:
-  - React & TypeScript
-  - Spring Boot advanced patterns
-  - CI/CD pipelines
-- 🚀 I have deployed apps on **Azure, AWS and Vercel**
-- ✔ Ask me about anything, I am happy to help
-- 📫 Reach out to me at: <a href="mailto:marianorama36@gmail.com">marianorama36@gmail.com</a>
+`Java` `Spring Boot` `React` `PostgreSQL` `Docker` `GitHub Actions` `Playwright`
 
----
+### AI assistant for accounting firms
+University project, team of 3. It reads invoices and payment slips (PDF or photo) with LLMs, checks the extracted data with guardrails and answers questions about clients through an agent with function calling. *Private repository.*
 
-## My Skills Include
+`Python` `Pydantic` `Streamlit` `Langfuse` `pytest`
 
-<h4>Languages</h4>
-<span>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white">
-</span>
+### Marketplace
+REST API with JWT authentication and a React frontend, deployed on Vercel.
+[API](https://github.com/MarianoRama/marketplace-api) · [Client](https://github.com/MarianoRama/marketplace-client)
 
-<h4>Frameworks & Libraries</h4>
-<span>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-</span>
+`Node.js` `Express` `MongoDB` `React`
 
-<h4>Databases</h4>
-<span>
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-</span>
+## Certifications
 
-<h4>Cloud & Tools</h4>
-<span>
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white">
-  <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-  <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white">
-</span>
+- AWS Certified AI Practitioner (2026)
+- [Microsoft IT Support Specialist Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/1E1S4WC1D9JR) (2026)
+- Networking Basics, Cisco Networking Academy (2026)
+
+## Languages
+
+Spanish (native) · English (B1)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/marianorama) · [Portfolio](https://marianorama.github.io) · marianorama36@gmail.com
