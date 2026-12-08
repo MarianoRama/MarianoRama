@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;Node.js%2C+React%2C+Python+and+Java;From+the+database+to+the+screen" alt="Full Stack Developer"></picture>
+  <picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;Node.js%2C+React%2C+Python+and+Java" alt="Full Stack Developer"></picture>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center"><b>About me</b></p>
 
-<p align="center">I study Information Technology Analyst at Universidad ORT Uruguay (6th semester, intermediate degree: Programmer Analyst). I like building complete applications, from the database to the screen.</p>
+<p align="center">I study Information Technology Analyst at Universidad ORT Uruguay (6th semester, intermediate degree: Programmer Analyst). I like building complete applications.</p>
 
 <p align="center">📍 Uruguay &nbsp;·&nbsp; 💬 Spanish (native), English (B1)</p>
 
